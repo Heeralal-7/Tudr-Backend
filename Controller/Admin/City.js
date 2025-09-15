@@ -5,6 +5,7 @@ const cityModel = require("../../Model/City")
 const createCity = async (req,res) => {
     try {
     const { city } = req.body;
+    // new code 
 
     if (!city) {
       return res.status(400).json({ success: false, message: "City name is required" });
